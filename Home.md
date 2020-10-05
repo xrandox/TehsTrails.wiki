@@ -5,6 +5,7 @@ This is still a work in progress but hopefully it will help clear up any questio
 ## Things to add:
 ### General:
 * How to 'Install' Packs
+    - Add pictures
 
 ### World Completion:
 * General Explanation
