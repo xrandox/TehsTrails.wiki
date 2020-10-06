@@ -12,6 +12,7 @@
 
 ![](https://imgur.com/IPzcjRg.png) - Marks either the hero point itself or the path leading to it, so you don't miss it.
 
+***
 
 # Waypoint Markers
 Waypoint markers are used to signify when and what waypoint you should teleport to. They are set up in the most intuitive way possible. When you open your map, you'll notice some waypoints have a marker with a squad symbol in it over them like the waypoint marker below. While running, you will eventually come to a dead-end with a purple crosshair and a squad symbol in it, like the waypoint target below. Simply open your map and click on the respective marker to continue on the trail. 
@@ -21,6 +22,8 @@ Waypoint markers are used to signify when and what waypoint you should teleport 
 ![](https://imgur.com/CMlplFy.png) - Waypoint Target
 
 Video Demonstration - [Waypoint Marker Example](https://streamable.com/rh8o3)
+
+***
 
 # General Markers
 
@@ -35,6 +38,8 @@ Video Demonstration - [Waypoint Marker Example](https://streamable.com/rh8o3)
 ![](https://imgur.com/WtOj6eG.png) - Marks the end of a map! If you have 100% after reaching this, you missed something :(
 
 ![](https://imgur.com/blZesIx.png) ![](https://imgur.com/7hJ922C.png) - Used very sparingly to mark points were Prototype Position Rewinder can be used.
+
+***
 
 # Mount Markers
 These markers are typically self-explanatory. They do not necessarily denote the best option (beetle+bunny to restore endurance is often the best) but they are a generally good option and sometimes denote places where the mount MUST be used (often for griffon or bunny). If you want more info on the best use-cases for mounts, refer to the general tips page.
@@ -55,6 +60,8 @@ For the sake of the wiki:
 
 ![](https://imgur.com/t8B4HBm.png) - Used in areas where Springer should be used to ascend vertically. Skyscale can often also work, albeit typically slower. 
 
+***
+
 # Heart Markers
 
 ![](https://imgur.com/q6ZoWKB.png) - Occasionally used to mark where to deposit turn-in items for hearts.
@@ -74,6 +81,8 @@ For the sake of the wiki:
 ### Heart-Specific Markers
 There are some other "Heart-Specific Markers" meaning that they're purposely made for one or two hearts in particular. They can be anything from answers to NPC questions to numbers for an order in which you need to do something. 
 
+***
+
 # Trails
 
 ![](https://imgur.com/2HtAWab.png) - This is the core trail that will lead you to all Points of Interest, Vistas, and Waypoints. 
@@ -85,6 +94,8 @@ There are some other "Heart-Specific Markers" meaning that they're purposely mad
 ![](https://imgur.com/IZRcBW3.png) - This trail will lead you to Hero Points if they are off the main trail. 
 
 ![](https://imgur.com/TtDjVB4.png) - Used in the areas (few) that Skyscale is used, as an alternate (quicker) path for those with the mount. 
+
+***
 
 # Excess Markers
 
