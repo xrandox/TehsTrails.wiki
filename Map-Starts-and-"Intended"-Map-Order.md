@@ -1,10 +1,15 @@
 # Map Starting Points
 Here is a screenshot of all the map starting points. You'll find these same markers if you open your map in either Lion's Arch or Mistlock Sanctuary. 
 ![](https://imgur.com/ezsWMA4.png)
-# "Intended" Map Order
-I want to make an important disclaimer here: The maps were not necessarily designed to flow seamlessly from one to the next and as such there's no real "Intended" map order. Do not feel obligated to complete maps in this order, if you have your own preferred order then by all means follow that, this is not the end-all-be-all map order.
 
-However, if you want to follow the same order I do in my speedruns it is:
+***
+
+# "Intended" Map Order
+I want to make an important disclaimer here: The maps were not necessarily designed to flow seamlessly from one to the next and as such there's no real "Intended" map order. Do not feel obligated to complete maps in this order, if you have your own preferred order then, by all means, follow that. This is not the end-all-be-all map order. 
+
+_With that in mind: All the cities start from their respective portal in Lion's Arch and Fields of Ruin starts from the Divinity's Reach portal._
+
+If you want to follow the same order I do in my speedruns it is:
 1. Lion's Arch
 2. Rata Sum
 3. The Grove
@@ -36,5 +41,7 @@ However, if you want to follow the same order I do in my speedruns it is:
 29. Blazeridge Steppes
 30. Iron Marches
 31. Fields of Ruin
+
+***
 
 Furthermore, if you fancy a try at speedrunning and would like to download my LiveSplits split setup, you can get that [here.](https://drive.google.com/file/d/1G-1QEOm64uKQJMXHPnWIigdlXvMDxhK6/view?usp=sharing)
