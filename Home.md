@@ -2,17 +2,17 @@
 
 This is still a work in progress but hopefully it will help clear up any questions you might have. The majority of this wiki will be focused on the World Comp pack as it is the more complex pack and that will likely be where most of the questions arise.
 
-## Things to add:
+## Directory
 ### General:
-* How to 'Install' Packs
-    - Add pictures
+* [Home](https://github.com/xrandox/TehsTrails/wiki)
+* [How To "Install" and Use Packs](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Packs)
 
 ### World Completion:
-* General Explanation
-* Pack Legend
-* Starting Points and General Route Pathing
-* General Map Comp Tips + Builds
-* List of TP Hearts + Item Names
+* [General Explanation](https://github.com/xrandox/TehsTrails/wiki/General-Explanation)
+* [Pack Legend](https://github.com/xrandox/TehsTrails/wiki/Pack-Legend)
+* [Map Starting Points and "Intended" Map Order](https://github.com/xrandox/TehsTrails/wiki/Map-Starting-Points-and-%22Intended%22-Map-Order)
+* [General Map Comp Tips and Builds](https://github.com/xrandox/TehsTrails/wiki/General-Map-Comp-Tips-and-Builds)
+* [List of Trading Post Heart Items](https://github.com/xrandox/TehsTrails/wiki/List-of-Trading-Post-Heart-Items)
 
 ### Teh's Train Trails:
 * General Explanation
