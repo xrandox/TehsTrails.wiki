@@ -49,14 +49,16 @@ The slave laborer who helped me keep organized:
 Map Testers:
 * Alatar.7364
 * Blood.5607
+* choco.5918
 * Emikadon.8542
 * Frenzy.6189
+* iToPouch.5073
+* justsoelmo.7068
+* Lycart.5487
 * Mavrande.5849
 * Predator.1430
 * Scott Ware.7291
-* choco.5918
-* iToPouch.5073
-* justsoelmo.7068
+* ScythShot.9236
 * xhellkellx.4853
 
 Assets from:
