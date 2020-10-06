@@ -10,5 +10,3 @@ Installing and Using .taco Packs is really quick and simple, just follow the ste
 1. After you've placed the pack into your POIs folder, just log into GW2 and run GW2TacO.exe!
 2. You'll see the HUD come to life and if you're in core Tyria, you'll likely see paths already.
 3. You can click on the taco icon in the top left of your screen if you want to alter TacO settings or hide the pack. 
-
-`Add Pictures On this Page`
