@@ -1,5 +1,6 @@
 
 ### Item | Name x(amount) | Map | `Closest Linkable Location to Heart` | Turn-in To
+_The listed amount is how much it takes to instantly complete the heart._
 
 ![](https://imgur.com/W1JHYJd.png) Caledon Lavender x20 | Caledon Forest | `[&BDcBAAA=]` | Harvester Mavad
 
