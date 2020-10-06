@@ -35,7 +35,7 @@ Video Demonstration - [Waypoint Marker Example](https://streamable.com/rh8o3)
 
 ![](https://imgur.com/rfskrTG.png) - Used to mark where you need to either enter or leave an instance. 
 
-![](https://imgur.com/WtOj6eG.png) - Marks the end of a map! If you have 100% after reaching this, you missed something :(
+![](https://imgur.com/WtOj6eG.png) - Marks the end of a map! If you don't have 100% after reaching this, you missed something :(
 
 ![](https://imgur.com/blZesIx.png) ![](https://imgur.com/7hJ922C.png) - Used very sparingly to mark points were Prototype Position Rewinder can be used.
 
