@@ -1,5 +1,5 @@
-* [Home](https://github.com/xrandox/TehsTrails/wiki)
 * General
+    * [Home](https://github.com/xrandox/TehsTrails/wiki)
     * [How To "Install" and Use Packs](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Packs)
 * World Completion
     * [General Explanation](https://github.com/xrandox/TehsTrails/wiki/General-Explanation)
