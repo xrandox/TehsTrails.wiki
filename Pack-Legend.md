@@ -74,6 +74,8 @@ For the sake of the wiki:
 
 ![](https://imgur.com/6RP43RG.png) - Used to denote when you should talk to NPC's for heart completion. Sometimes used with heart zones to denote general area (if the npc's move)
 
+![](https://imgur.com/dPdjVI9.png) - Occasionally used to point at objects of interest that don't fall under other markers description. 
+
 ![](https://imgur.com/rkMGq7j.png) - Used to show hearts that can be instantly completed by buying items off the trading post and turning them into the NPC.
 
 ![](https://imgur.com/gXzFRJJ.png) - Often used to show when you can weapon swap to quick cancel actions. Not all use cases are marked, so you can always try and see even if it's not marked. 
@@ -94,10 +96,3 @@ There are some other "Heart-Specific Markers" meaning that they're purposely mad
 ![](https://imgur.com/IZRcBW3.png) - This trail will lead you to Hero Points if they are off the main trail. 
 
 ![](https://imgur.com/TtDjVB4.png) - Used in the areas (few) that Skyscale is used, as an alternate (quicker) path for those with the mount. 
-
-***
-
-# Excess Markers
-
-![](https://imgur.com/dPdjVI9.png) - Check if these arrows are actually used for anything or if they should be switched to 'gather'
-
