@@ -9,9 +9,15 @@ This is still a work in progress but hopefully it will help clear up any questio
 
 ### World Completion:
 * [General Explanation](https://github.com/xrandox/TehsTrails/wiki/General-Explanation)
+    * [What is the point?](https://github.com/xrandox/TehsTrails/wiki/General-Explanation#whats-the-point-of-this-pack)
+    * [Why use _this_ pack?](https://github.com/xrandox/TehsTrails/wiki/General-Explanation#why-should-i-use-this-pack)
+    * [Pack Features](https://github.com/xrandox/TehsTrails/wiki/General-Explanation#pack-features)
+    * [Credits](https://github.com/xrandox/TehsTrails/wiki/General-Explanation#credits)
 * [Pack Legend](https://github.com/xrandox/TehsTrails/wiki/Pack-Legend)
 * [Map Starting Points and "Intended" Map Order](https://github.com/xrandox/TehsTrails/wiki/Map-Starting-Points-and-%22Intended%22-Map-Order)
 * [General Map Comp Tips and Builds](https://github.com/xrandox/TehsTrails/wiki/General-Map-Comp-Tips-and-Builds)
+    * Tips
+    * Builds
 * [List of Trading Post Heart Items](https://github.com/xrandox/TehsTrails/wiki/List-of-Trading-Post-Heart-Items)
 
 ### Teh's Train Trails:
