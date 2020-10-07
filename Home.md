@@ -16,8 +16,9 @@ This is still a work in progress but hopefully it will help clear up any questio
 * [Pack Legend](https://github.com/xrandox/TehsTrails/wiki/Pack-Legend)
 * [Map Starting Points and "Intended" Map Order](https://github.com/xrandox/TehsTrails/wiki/Map-Starting-Points-and-%22Intended%22-Map-Order)
 * [General Map Comp Tips and Builds](https://github.com/xrandox/TehsTrails/wiki/General-Map-Comp-Tips-and-Builds)
-    * Tips (WIP)
-    * Builds (WIP)
+    * [Tips](https://github.com/xrandox/TehsTrails/wiki/General-Map-Comp-Tips-and-Builds#general-tips-for-map-completion)
+    * [The Profession Debate](https://github.com/xrandox/TehsTrails/wiki/General-Map-Comp-Tips-and-Builds#the-profession-debate)
+    * [Builds](https://github.com/xrandox/TehsTrails/wiki/General-Map-Comp-Tips-and-Builds#builds)
 * [List of Trading Post Heart Items](https://github.com/xrandox/TehsTrails/wiki/List-of-Trading-Post-Heart-Items)
 
 ### Teh's Train Trails:
