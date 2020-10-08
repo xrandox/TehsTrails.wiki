@@ -21,6 +21,6 @@ This is still a work in progress but hopefully it will help clear up any questio
     * [Builds](https://github.com/xrandox/TehsTrails/wiki/General-Map-Comp-Tips-and-Builds#builds)
 * [List of Trading Post Heart Items](https://github.com/xrandox/TehsTrails/wiki/List-of-Trading-Post-Heart-Items)
 
-### Teh's Train Trails:
+### Hero Point Train Trails:
 * General Explanation (WIP)
 * Pack Legend (WIP)
