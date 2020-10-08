@@ -21,7 +21,7 @@ Waypoint markers are used to signify when and what waypoint you should teleport 
 
 ![](https://imgur.com/CMlplFy.png) - Waypoint Target
 
-Video Demonstration - [Waypoint Marker Example](https://streamable.com/rh8o3)
+Video Demonstration - [Waypoint Marker Example](https://streamable.com/nl92an)
 
 ***
 
