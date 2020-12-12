@@ -24,7 +24,7 @@ _The listed amount is how much it takes to instantly complete the heart._
 
 ![](https://imgur.com/0WaPORh.png) Volcanic Earth Elemental Core x20 | Mount Maelstrom | `[&BNYCAAA=]` | Krewe Apprentice Blork
 
-![](https://imgur.com/gUeQ7aQ.png) Alpha Inquest Control Key | Mount Maelstrom | `[&BNICAAA=]` | Lightbringer Krentch
+![](https://imgur.com/gUeQ7aQ.png) Alpha Inquest Control Key x20 | Mount Maelstrom | `[&BNICAAA=]` | Lightbringer Krentch
 
-![](https://imgur.com/YDTxcGT.png) Barracuda Meat | Fireheart Rise | `[&BB4CAAA=]` | Enduring Protector
+![](https://imgur.com/YDTxcGT.png) Barracuda Meat x25 | Fireheart Rise | `[&BB4CAAA=]` | Enduring Protector
 
