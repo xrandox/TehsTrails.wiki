@@ -46,7 +46,7 @@ The creator of Blish HUD who made a trail editing tool that made fine-tuning the
 
 ***
 
-The ever-so-talented artist who drew the custom mount markers and kept me from going _completely_ insane.
+The ever-so-talented artist who drew the custom mount markers and kept me from going _completely_ insane:
 * foxetrotte.6873
 
 ***
