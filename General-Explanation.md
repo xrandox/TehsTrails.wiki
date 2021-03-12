@@ -42,7 +42,7 @@ I've had a ton of volunteer help with reviewing and polishing this pack so it wo
 
 The creator of Blish HUD who made a trail editing tool that made fine-tuning the routing possible:
 * Freesnöw/LandersXanders.1235
-* Check out the BHUD discord if you're interested in the development of a new in-game HUD! https://discord.com/invite/2HKg78n
+* Check out the BHUD discord if you're interested in the development of a new in-game HUD! https://discord.com/2HKg78n
 
 The mad lad who helped with a bunch of the mind-numbing stuff, helped optimize routing and went slightly insane with me in the process: 
 * Odeh.9310
