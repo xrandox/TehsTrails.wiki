@@ -70,6 +70,7 @@ Map Testers:
 * Alatar.7364
 * Blood.5607
 * choco.5918
+* Don.9870
 * Emikadon.8542
 * Frenzy.6189
 * iToPouch.5073
