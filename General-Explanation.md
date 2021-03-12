@@ -40,11 +40,18 @@ I've had a ton of volunteer help with reviewing and polishing this pack so it wo
 
 ### Special Thanks To:
 
-The mad lad who helped with a bunch of the mind-numbing stuff:
+The creator of Blish HUD who made a trail editing tool that made fine-tuning the routing possible:
+* Freesnöw/LandersXanders.1235
+* Check out the BHUD discord if you're interested in the development of a new in-game HUD! https://discord.com/invite/2HKg78n
+
+The mad lad who helped with a bunch of the mind-numbing stuff: 
 * Odeh.9310
 
 The slave laborer who helped me keep organized:
 * Orange Turtle.3546
+
+The Overflow Trading Company for supporting me along the way, pushing me to finish it, and providing me many of the map testers:
+* https://discord.gg/7tWwz499rX
 
 Map Testers:
 * Alatar.7364
@@ -62,7 +69,8 @@ Map Testers:
 * xhellkellx.4853
 
 Assets from:
-* ArenaNet
+* Custom mount markers by the ever-so-talented foxetrotte.6873
+* Most icons from ArenaNet
 
 Created by:
 * xTeh.7146 | null#7146
