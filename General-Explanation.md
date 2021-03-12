@@ -66,7 +66,7 @@ The Overflow Trading Company for supporting me along the way, pushing me to fini
 
 ***
 
-Map Testers:
+The many map testers and contributors who beta-tested the maps so I didn't have to run them over and over:
 * Alatar.7364
 * Blood.5607
 * choco.5918
