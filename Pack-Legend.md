@@ -31,14 +31,13 @@ Video Demonstration - [Waypoint Marker Example](https://streamable.com/nl92an)
 
 ![](https://imgur.com/5LLw1VA.png) - Used sparingly in areas where the bond of faith skill will get you to otherwise unreachable platforms.
 
-![](https://imgur.com/j3Xuziw.png) - Use sparingly to show areas where the player must dismount to proceed.
-
 ![](https://imgur.com/rfskrTG.png) - Used to mark where you need to either enter or leave an instance. 
 
 ![](https://imgur.com/WtOj6eG.png) - Marks the end of a map! If you don't have 100% after reaching this, you missed something :(
 
 ![](https://imgur.com/blZesIx.png) ![](https://imgur.com/7hJ922C.png) - Used very sparingly to mark points were Prototype Position Rewinder can be used.
 
+![](https://imgur.com/iYwdlIz.png) - Used to mark places that can be timegated/locked out for whatever reason.
 ***
 
 # Mount Markers
@@ -46,20 +45,23 @@ These markers are typically self-explanatory. They do not necessarily denote the
 
 For the sake of the wiki:
 
-![](https://imgur.com/w46eLy9.png) - This marker is used during long straightaways which are good for Beetle. 
+![](https://imgur.com/Un5dAE2.png) - This marker is used during long straightaways which are good for Beetle. 
 
 ![](https://imgur.com/uvmA7vT.png) - Used to denote areas where griffon should be used. Skyscale will often work as well, but griffon is almost always faster.
 
-![](https://imgur.com/VCAVLk8.png) - Used very sparingly on slopes where it is superior to all other forms of travel.
+![](https://imgur.com/MJCNjjy.png) - Used on slopes where it is superior to all other forms of travel.
 
-![](https://imgur.com/as4nRFE.png) - Used all over as a general guide that you can switch back to your preferred land mount. Does not mean that raptor is always the best in these cases. Rarely used for when raptor is needed to jump long gaps.
+![](https://imgur.com/HoDA6kS.png) - Used over flat ground that is too short for Beetle or where it's needed to jump long gaps.
 
-![](https://imgur.com/8hUPkyY.png) - Used to denote when Skimmer should be used. Typically obvious, whenever there's water to cross. 
+![](https://imgur.com/7HA0cnC.png) - Used to denote when Skimmer should be used. Typically obvious, whenever there's water to cross (although sometimes beetle is used to skip across water). It's not shown every time you go underwater, but if you have the underwater mastery, obviously you should be using skimmer underwater.
 
-![](https://imgur.com/Z0gU2rn.png) - Used to denote where Skyscale can be used, always has an alternate path for those without skyscale. 
+![](https://imgur.com/gyb8GMc.png) - Used to denote where Skyscale can be used, always has an alternate path for those without skyscale. 
 
-![](https://imgur.com/t8B4HBm.png) - Used in areas where Springer should be used to ascend vertically. Skyscale can often also work, albeit typically slower. 
+![](https://imgur.com/1eI9GxG.png) - Used in areas where Springer should be used to ascend vertically. Skyscale can often also work, albeit typically slower. 
 
+![](https://imgur.com/j3Xuziw.png) - Used sparingly to show areas where the player should dismount.
+
+![](https://imgur.com/nD80Zhr.png) - Denotes where you should use the bunny to springer tech to get a super dive. To perform this, get on your springer and hold down your jump key - while still holding down the key, once your endurance bar is down to about 1/4 left, also press and hold your griffon mount key. If you do it correctly, you should be shot up in the air on bunny and then swap into griffon at the apex of the jump. It takes a bit to master at first, but it's easy to replicate once you get it down. An example can be found here:
 ***
 
 # Heart Markers
@@ -89,6 +91,8 @@ There are some other "Heart-Specific Markers" meaning that they're purposely mad
 
 ![](https://imgur.com/2HtAWab.png) - This is the core trail that will lead you to all Points of Interest, Vistas, and Waypoints. 
 
+![](https://imgur.com/p2SsGOz.png) ![](https://imgur.com/jCyPF1p.png) ![](https://imgur.com/pyif4Ap.png) ![](https://imgur.com/S49K28k.png) ![](https://imgur.com/PEteTY8.png) ![](https://imgur.com/3meq57Q.png) - Alternate colors of the main trail. Blue is obviously the superior choice, but if you disagree you can switch to whatever color you like the best. 
+
 ![](https://imgur.com/GeCFjol.png) - This is the heart trail, it will lead you to hearts and back if you are choosing to do them as you go (recommended)
 
 ![](https://imgur.com/9QYsw9S.png) - These orange zones on the ground will denote "hot spots" for hearts where you can quickly get heart progress.
@@ -96,3 +100,5 @@ There are some other "Heart-Specific Markers" meaning that they're purposely mad
 ![](https://imgur.com/IZRcBW3.png) - This trail will lead you to Hero Points if they are off the main trail. 
 
 ![](https://imgur.com/TtDjVB4.png) - Used in the areas (few) that Skyscale is used, as an alternate (quicker) path for those with the mount. 
+
+![](https://imgur.com/rmcApPc.png) - The aptly named "Trail of Shame". This is a place marker for now until I can get a better trail png. Used for areas where there are difficult or easy to mess up griffon dives. If you mess up the dive, just follow the trail of shame. Don't worry, you'll get it next time!
