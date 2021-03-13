@@ -45,7 +45,7 @@ These markers are typically self-explanatory. They do not necessarily denote the
 
 For the sake of the wiki:
 
-![](https://imgur.com/Un5dAE2.png) - This marker is used during long straightaways which are good for Beetle. 
+![](https://imgur.com/Un5dAE2.png) - This marker is used whenever there's a long enough stretch to make it viable. This is your fastest means of transportation, so try and get good with it. The more you can stay going sonic on beetle, the faster you'll be overall. Using springer to refill the stamina gauge quickly is usually worth it over using one of the other mounts or waiting for the bar to refill while on beetle. 
 
 ![](https://imgur.com/vXDTxYA.png) - Used to denote areas where griffon should be used. Skyscale will often work as well, but griffon is almost always faster.
 
