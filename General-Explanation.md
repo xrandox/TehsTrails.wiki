@@ -75,6 +75,7 @@ The many map testers and contributors who beta-tested the maps so I didn't have 
 * Frenzy.6189
 * iToPouch.5073
 * justsoelmo.7068
+* lokko.7534
 * Lycart.5487
 * Mavrande.5849
 * Predator.1430
