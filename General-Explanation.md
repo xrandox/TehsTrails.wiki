@@ -37,7 +37,7 @@ The answer is simple: speed. There are many other packs or tools for map complet
 
 
 ## Credits
-I've had a ton of volunteer help with reviewing and polishing this pack so it wouldn't be right if I didn't give some sort of acknowledgment to those who helped along the way. With no further ado:
+I've had a ton of volunteer help with reviewing and polishing this pack so it wouldn't be right if I didn't give some sort of acknowledgment to those who helped along the way.
 
 ### Special Thanks To:
 
