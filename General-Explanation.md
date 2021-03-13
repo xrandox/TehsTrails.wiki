@@ -67,6 +67,16 @@ The Overflow Trading Company for supporting me along the way, pushing me to fini
 
 ***
 
+The original pioneers of map comp speedrunning, who developed the base routing that I took off with and gave me the idea of creating this pack:
+* Lulleh.6714 - [LAW] | ideka's AugTyr
+
+***
+
+The creator of TacO, the entire reason I can even share this pack with you all:
+* BoyC.2653
+
+***
+
 The many map testers and contributors who beta-tested the maps so I didn't have to run them over and over:
 * Alatar.7364
 * Ank.9537
