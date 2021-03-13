@@ -68,6 +68,7 @@ The Overflow Trading Company for supporting me along the way, pushing me to fini
 
 The many map testers and contributors who beta-tested the maps so I didn't have to run them over and over:
 * Alatar.7364
+* Ank.9537
 * Blood.5607
 * choco.5918
 * Don.9870
@@ -78,9 +79,11 @@ The many map testers and contributors who beta-tested the maps so I didn't have 
 * lokko.7534
 * Lycart.5487
 * Mavrande.5849
+* Pizzous.4783
 * Predator.1430
 * Scott Ware.7291
 * ScythShot.9236
+* Tacnayn.2754
 * xhellkellx.4853
 
 ***
