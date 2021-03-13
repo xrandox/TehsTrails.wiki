@@ -84,6 +84,7 @@ The many map testers and contributors who beta-tested the maps so I didn't have 
 * Scott Ware.7291
 * ScythShot.9236
 * Tacnayn.2754
+* Xanky.6475
 * xhellkellx.4853
 
 ***
