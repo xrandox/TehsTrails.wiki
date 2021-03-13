@@ -47,7 +47,7 @@ For the sake of the wiki:
 
 ![](https://imgur.com/Un5dAE2.png) - This marker is used during long straightaways which are good for Beetle. 
 
-![](https://imgur.com/uvmA7vT.png) - Used to denote areas where griffon should be used. Skyscale will often work as well, but griffon is almost always faster.
+![](https://imgur.com/vXDTxYA.png) - Used to denote areas where griffon should be used. Skyscale will often work as well, but griffon is almost always faster.
 
 ![](https://imgur.com/MJCNjjy.png) - Used on slopes where it is superior to all other forms of travel.
 
