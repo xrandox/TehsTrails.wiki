@@ -93,7 +93,7 @@ There are some other "Heart-Specific Markers" meaning that they're purposely mad
 
 ![](https://imgur.com/p2SsGOz.png) ![](https://imgur.com/jCyPF1p.png) ![](https://imgur.com/pyif4Ap.png) ![](https://imgur.com/S49K28k.png) ![](https://imgur.com/PEteTY8.png) ![](https://imgur.com/3meq57Q.png) - Alternate colors of the main trail. Blue is obviously the superior choice, but if you disagree you can switch to whatever color you like the best. 
 
-![](https://imgur.com/GeCFjol.png) - This is the heart trail, it will lead you to hearts and back if you are choosing to do them as you go (recommended)
+![](https://imgur.com/GeCFjol.png) - This is an optional heart trail, it's used in like one or two spots where you may need to go to another area to finish the heart you're on.
 
 ![](https://imgur.com/9QYsw9S.png) - These orange zones on the ground will denote "hot spots" for hearts where you can quickly get heart progress.
 
