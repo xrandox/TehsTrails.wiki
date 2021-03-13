@@ -19,11 +19,12 @@ The answer is simple: speed. There are many other packs or tools for map complet
     - Short descriptions at empty heart markers to make sure players understand what to be doing
     - Mount markers to guide players whenever a mount change is necessary
 - Multi-colored trails to follow depending on the player's preferences, including:
-    - A main trail that goes to all Waypoints, Points of Interest, and Vistas
-    - Heart trails to lead players to "out of the way" hearts for those who choose to do hearts as they go (recommended)
+    - The main trail that goes to all Waypoints, Points of Interest, Vistas, and Hearts
+         - Alternate colors for the main trail, so the user can choose which color they prefer.
     - Heart zones that mark "hotspots" for completing hearts
     - Optional hero point trails for those who can't buy hero points from WvW
-    - Mount specific trails for players that have access to some of the more exclusive mounts
+    - Mount specific trails for players that have access to some of the more exclusive mounts (Skyscale)
+    - A 'trail of shame' to follow in case you mess up some of the harder tricks. (You'll get it next time!)
 - Hand-Tweaked Visibility Settings
     - Each marker and trail have had their visibilities tweaked so they are clearly visible but don't clutter the player's screen or maps
     - Starting points and Waypoint Markers clearly displayed on the map for the player
@@ -47,7 +48,7 @@ The creator of Blish HUD who made the trail editing tool that made fine-tuning t
 ***
 
 The ever-so-talented artist who drew the custom mount markers and kept me from going _completely_ insane:
-* foxetrotte.6873
+* foxetrotte.6873 | foxe#9222 | [@foxetails](http://instagram.com/foxetails)
 
 ***
 
