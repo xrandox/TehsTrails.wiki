@@ -82,6 +82,7 @@ The many map testers and contributors who beta-tested the maps so I didn't have 
 * Ank.9537
 * Blood.5607
 * choco.5918
+* Deekay.1579
 * Don.9870
 * Emikadon.8542
 * Frenzy.6189
@@ -89,13 +90,16 @@ The many map testers and contributors who beta-tested the maps so I didn't have 
 * justsoelmo.7068
 * lokko.7534
 * Lycart.5487
+* Lyra.7082
 * Mavrande.5849
 * Pizzous.4783
 * Predator.1430
 * Scott Ware.7291
 * ScythShot.9236
+* Sj Vermeulen.1470
 * Tacnayn.2754
 * Xanky.6475
+* xeronil.6930
 * xhellkellx.4853
 
 ***
