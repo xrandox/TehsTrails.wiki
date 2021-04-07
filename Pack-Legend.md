@@ -61,7 +61,7 @@ For the sake of the wiki:
 
 ![](https://imgur.com/j3Xuziw.png) - Used sparingly to show areas where the player should dismount.
 
-![](https://imgur.com/nD80Zhr.png) - Denotes where you should use the bunny to springer tech to get a super dive. To perform this, get on your springer and hold down your jump key - while still holding down the key, once your endurance bar is down to about 1/4 left, also press and hold your griffon mount key. If you do it correctly, you should be shot up in the air on bunny and then swap into griffon at the apex of the jump. It takes a bit to master at first, but it's easy to replicate once you get it down. An example can be found here:
+![](https://imgur.com/nD80Zhr.png) - Denotes where you should use the bunny to springer tech to get a super dive. To perform this, get on your springer and hold down your jump key - while still holding down the key, once your endurance bar is down to about 1/4 left, also press and hold your griffon mount key. If you do it correctly, you should be shot up in the air on bunny and then swap into griffon at the apex of the jump. It takes a bit to master at first, but it's easy to replicate once you get it down. [Here's a demonstration.](https://streamable.com/6udtba)
 ***
 
 # Heart Markers
