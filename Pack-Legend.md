@@ -89,16 +89,16 @@ There are some other "Heart-Specific Markers" meaning that they're purposely mad
 
 # Trails
 
-![](https://imgur.com/2HtAWab.png) - This is the core trail that will lead you to all Points of Interest, Vistas, and Waypoints. 
+![](https://imgur.com/H9HkGhd.png) - This is the core trail that will lead you to all Points of Interest, Vistas, and Waypoints. 
 
-![](https://imgur.com/p2SsGOz.png) ![](https://imgur.com/jCyPF1p.png) ![](https://imgur.com/pyif4Ap.png) ![](https://imgur.com/S49K28k.png) ![](https://imgur.com/PEteTY8.png) ![](https://imgur.com/3meq57Q.png) - Alternate colors of the main trail. Blue is obviously the superior choice, but if you disagree you can switch to whatever color you like the best. 
+![](https://imgur.com/MP6OOd9.png) ![](https://imgur.com/lmxMW55.png) ![](https://imgur.com/W1wGYWN.png) ![](https://imgur.com/8uDt7uv.png) ![](https://imgur.com/JIDF6pm.png) ![](https://imgur.com/OPT61eu.png) ![](https://imgur.com/uhpLOM6.png) - Alternate colors of the main trail. Blue is obviously the superior choice, but if you disagree you can switch to whatever color you like the best. 
 
-![](https://imgur.com/GeCFjol.png) - This is an optional heart trail, it's used in like one or two spots where you may need to go to another area to finish the heart you're on.
+![](https://imgur.com/T91SJbz.png) - This is an optional heart trail, it's used in like one or two spots where you may need to go to another area to finish the heart you're on.
 
 ![](https://imgur.com/9QYsw9S.png) - These orange zones on the ground will denote "hot spots" for hearts where you can quickly get heart progress.
 
-![](https://imgur.com/IZRcBW3.png) - This trail will lead you to Hero Points if they are off the main trail. 
+![](https://imgur.com/hJkLIYd.png) - This trail will lead you to Hero Points if they are off the main trail. 
 
-![](https://imgur.com/TtDjVB4.png) - Used in the areas (few) that Skyscale is used, as an alternate (quicker) path for those with the mount. 
+![](https://imgur.com/9azZ4Wh.png) - Used in the areas (few) that Skyscale is used, as an alternate (quicker) path for those with the mount. 
 
 ![](https://imgur.com/rmcApPc.png) - The aptly named "Trail of Shame". This is a place marker for now until I can get a better trail png. Used for areas where there are difficult or easy to mess up griffon dives. If you mess up the dive, just follow the trail of shame. Don't worry, you'll get it next time!
