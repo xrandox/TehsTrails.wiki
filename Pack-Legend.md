@@ -101,4 +101,4 @@ There are some other "Heart-Specific Markers" meaning that they're purposely mad
 
 ![](https://imgur.com/9azZ4Wh.png) - Used in the areas (few) that Skyscale is used, as an alternate (quicker) path for those with the mount. 
 
-![](https://imgur.com/rmcApPc.png) - The aptly named "Trail of Shame". This is a place marker for now until I can get a better trail png. Used for areas where there are difficult or easy to mess up griffon dives. If you mess up the dive, just follow the trail of shame. Don't worry, you'll get it next time!
+![](https://imgur.com/jZGyVi1.png) - The aptly named "Trail of Shame". This is a place marker for now until I can get a better trail png. Used for areas where there are difficult or easy to mess up griffon dives. If you mess up the dive, just follow the trail of shame. Don't worry, you'll get it next time!
