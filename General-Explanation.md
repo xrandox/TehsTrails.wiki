@@ -5,7 +5,7 @@ The purpose of this pack is to cut down that completion time significantly, guid
 
 
 ## Why should I use _this_ pack?
-The answer is simple: speed. There are many other packs or tools for map completion, but all of them pale in comparison to how fast this pack is. I am personally a map comp speedrunner and I've worked for hundreds of hours with other speedrunners to find the most efficient routing. We make use of all the tools provided to experienced players to speed up the run: Mounts, gliding, mount masteries, waypoints, heart zones and markers, even some cool interaction tricks at hearts. All of this is compiled into one pack with one goal: be the fastest map completion tool out there. Currently, the map completion world record of 11 hours 43 minutes is held by this same routing.
+The answer is simple: speed. There are many other packs or tools for map completion, but all of them pale in comparison to how fast this pack is. I am personally a map comp speedrunner and I've worked for hundreds of hours with other speedrunners to find the most efficient routing. We make use of all the tools provided to experienced players to speed up the run: Mounts, gliding, mount masteries, waypoints, heart zones and markers, even some cool interaction tricks at hearts. All of this is compiled into one pack with one goal: be the fastest map completion tool out there. Currently, the map completion world record of 8 hours 59 minutes is held by this same routing.
 
 
 
