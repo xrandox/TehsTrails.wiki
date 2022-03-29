@@ -1,6 +1,6 @@
 # Welcome to the TehsTrails wiki! 
 
-This is still a work in progress but hopefully it will help clear up any questions you might have. The majority of this wiki will be focused on the World Comp pack as it is the more complex pack and that will likely be where most of the questions arise.
+This is still a work in progress but hopefully it will help clear up any questions you might have. The majority of this wiki will be focused on map completion as it is the more complex part of the pack and that will likely be where most of the questions arise.
 
 ## Directory
 ### General:
