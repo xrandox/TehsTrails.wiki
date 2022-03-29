@@ -5,7 +5,7 @@ This is still a work in progress but hopefully, it will help clear up any questi
 ## Directory
 ### General:
 * [Home](https://github.com/xrandox/TehsTrails/wiki)
-* [How To "Install" and Teh Trails](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Packs)
+* [How To "Install" and Teh Trails](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Teh-Trails)
 
 ### Map Completion:
 * [General Explanation](https://github.com/xrandox/TehsTrails/wiki/General-Explanation)
