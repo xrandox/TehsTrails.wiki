@@ -1,6 +1,6 @@
 * General
     * [Home](https://github.com/xrandox/TehsTrails/wiki)
-    * [How To Install and Use Packs](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Packs)
+    * [How To Install and Use Teh Trails](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Packs)
 * Map Completion
     * [General Explanation](https://github.com/xrandox/TehsTrails/wiki/General-Explanation)
     * [Pack Legend](https://github.com/xrandox/TehsTrails/wiki/Pack-Legend)
