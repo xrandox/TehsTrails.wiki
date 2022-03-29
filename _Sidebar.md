@@ -1,7 +1,7 @@
 * General
     * [Home](https://github.com/xrandox/TehsTrails/wiki)
     * [How To Install and Use Packs](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Packs)
-* World Completion
+* Map Completion
     * [General Explanation](https://github.com/xrandox/TehsTrails/wiki/General-Explanation)
     * [Pack Legend](https://github.com/xrandox/TehsTrails/wiki/Pack-Legend)
     * [Map Starting Points and Intended Map Order](https://github.com/xrandox/TehsTrails/wiki/Map-Starting-Points-and-%22Intended%22-Map-Order)
