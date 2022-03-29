@@ -1,13 +1,13 @@
 # Welcome to the TehsTrails wiki! 
 
-This is still a work in progress but hopefully it will help clear up any questions you might have. The majority of this wiki will be focused on map completion as it is the more complex part of the pack and that will likely be where most of the questions arise.
+This is still a work in progress but hopefully, it will help clear up any questions you might have. The majority of this wiki will be focused on map completion as it is the more complex part of the pack and that will likely be where most of the questions arise. As always, if you have any questions please join us in our [discord](https://discord.gg/yPkYmK9Xhu), we don't bite!
 
 ## Directory
 ### General:
 * [Home](https://github.com/xrandox/TehsTrails/wiki)
 * [How To "Install" and Use Packs](https://github.com/xrandox/TehsTrails/wiki/How-To-%22Install%22-and-Use-Packs)
 
-### World Completion:
+### Map Completion:
 * [General Explanation](https://github.com/xrandox/TehsTrails/wiki/General-Explanation)
     * [What is the point?](https://github.com/xrandox/TehsTrails/wiki/General-Explanation#whats-the-point-of-this-pack)
     * [Why use _this_ pack?](https://github.com/xrandox/TehsTrails/wiki/General-Explanation#why-should-i-use-this-pack)
