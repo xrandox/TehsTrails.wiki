@@ -47,7 +47,7 @@ tl;dr Meta = Deadeye; don't care about meta? play what keeps you sane
 ***
 
 # Builds
-Currently the undisputed champion of Core Tyria map comp is Deadeye. I will provide two builds which are used together when running, the power build that is used 95% of the time, and the condi build that is used at condi stacking heart, and briefly explain the mechanics and used of both
+Currently the undisputed champion of Core Tyria map comp is Deadeye. I will provide two builds which are used together when running, the power build that is used 95% of the time, and the condi build that is used at condi stacking hearts, and briefly explain the mechanics and used of both
 
 ## **[Power Deadeye](http://gw2skills.net/editor/?PawAoqRlN0w2qbZlNswGZjOMX7PVA-zRIYR09PINTo2RZlSR1sY1yG-e)**
 The idea of this build is very simple, you stack a lot of power, spec your deadeye's mark to hit like a truck, and nuke everything within 1500 range with a single skill, which resets it's cooldown and reduces the cooldown of your other skills by 20%. In core, mobs are so weak that very little will survive your mark. At higher levels, you finish things off with stolen skills, and for the extra beefy boys you encounter, pistol 3 spam is a surefire death sentence.
