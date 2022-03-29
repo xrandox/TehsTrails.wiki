@@ -40,21 +40,25 @@ The profession debate (what is the best choice?) is ongoing and pretty much will
 * Mobility - Specifically Shadowsteps or Blinks, preferably untargeted, used mainly to either move from mob to mob while in combat or break combat so you can mount
 * Stealth(*) - I put an asterisk here because it really only matters if you don't buy your hero points. If you don't, access to stealth can make commune HP significantly quicker.
 
-If you're familiar with the professions you probably already have a good idea of the "ideal" specs, but I'll spare you any guessing and hit you with my take: Meta = Daredevil or Chrono/Mirage. You can make a case for a lot of other specs, Renegade, Soulbeast, Tempest, but they all are going to underperform compared to DD/Chrono/Mirage. That said, if you don't care about meta and aren't trying to set records or pb's, please just play whatever you feel like. It's better you play something you are comfortable with and enjoy playing than try to fit the "speedrunner" build. 
+If you're familiar with the professions you probably already have a good idea of the "ideal" specs, but I'll spare you any guessing and tell you it's Deadeye. You can make a case for a lot of other specs, Daredevil, Chrono, maybe some of the new specs, but they are going to underperform compared to Deadeye. That said, if you don't care about speed and aren't trying to set records or pb's, please just play whatever you feel like. It's better you play something you are comfortable with and enjoy playing than try to fit the "speedrunner" build. 
 
-tl;dr Meta = Daredevil or Chrono/Mirage; don't care about meta? play what keeps you sane
+tl;dr Meta = Deadeye; don't care about meta? play what keeps you sane
 
 ***
 
 # Builds
-If you're interested in using my map comp builds and seeing the methodology behind them, here they are. I'll break each one down as well as showing some alternatives and things you can change on the fly. If you want a build for another class, I urge you to take a look at [Metabattle's Builds](https://metabattle.com/wiki/Open_World#Roaming_Builds). 
+Currently the undisputed champion of Core Tyria map comp is Deadeye. I will provide two builds which are used together when running, the power build that is used 95% of the time, and the condi build that is used at condi stacking heart, and briefly explain the mechanics and used of both
 
-**Note:** I am a thief main. I'm very familiar with it and that's what I run for 95% of my speedruns. I am not a mesmer main (even if my raid group might say I am), so I may not be able to provide quite as much information for those builds. 
+## **[Power Deadeye](http://gw2skills.net/editor/?PawAoqRlN0w2qbZlNswGZjOMX7PVA-zRIYR09PINTo2RZlSR1sY1yG-e)**
+The idea of this build is very simple, you stack a lot of power, spec your deadeye's mark to hit like a truck, and nuke everything within 1500 range with a single skill, which resets it's cooldown and reduces the cooldown of your other skills by 20%. In core, mobs are so weak that very little will survive your mark. At higher levels, you finish things off with stolen skills, and for the extra beefy boys you encounter, pistol 3 spam is a surefire death sentence.
 
-`Find my builds and throw them here`
+On top of this, you also carry Withdraw for a disengage + condi cleanse, Shadowstep and Infiltrators Signet for 2 1,200 range teleports (Infiltrators Signet must have a foe or ambient creature targetted), Assassin's Signet for even more burst, and Daggerstorm as a utility mob cleave/condi cleanse/panic evade. You can carry either a rifle for even more single target damage against high level mobs or a shortbow for even more mobility. I personally prefer shortbow in case shadowstep is off cooldown and I want to get out of combat, plus I can just use the condi one and it's one less piece of gear I have to remember. 
 
-Daredevil(Staff/SB):
+Highly Recommend changing your steal key to something easier than F1, but that's because I like my hands not crippled.
 
-Mesmer(Chrono):
+## [Condi Deadeye](http://gw2skills.net/editor/?PawAUhjlN0wO6YIhMqyGZjO2W9vUA-zRJYkRNfpkSBEZEUZI0RCYwA-e)
+Because our main build is daredevil, we have to work with core or deadeye specs for condi. Unfortunately neither is very appealing, but fortunately it doesn't matter all that much. The goal is to keep power damage low to give us time to build up condi's on a target, that way when they die and go to reset, the condi's continue ticking, repeatedly killing them and giving us credit for it, instantly completing the heart. Trailblazer's helps us do that the best, but you could potentially use other low power stat sets such as Dire or Ritualist. 
 
-Mesmer(Mirage):
+The main idea of the build is: Find mob(s) you are going to condi stack -> Prepare Thousand Needles -> Venoms -> Dodge to drop Caltrops -> Trigger Thousand Needles -> SB4 -> Swap Daggers to trigger sigils -> Dagger 3 with all the rest of your initiative -> Autoattack until they die
+
+Sounds like a lot but it's really not hard once you get it down and should easily stack more than enough condi's to successfully condi stack the heart. Once done, switch back to your power build and you're on your merry way.
