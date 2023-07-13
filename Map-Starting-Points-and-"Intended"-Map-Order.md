@@ -26,22 +26,21 @@ If you want to follow the same order I do in my speedruns it is:
 14. Bloodtide Coast
 15. Sparkfly Fen
 16. Mount Maelstrom
-17. Straits of Devastation
-18. Malchor's Leap
-19. Cursed Shore
-20. Dredgehaunt Cliffs
-21. Wayfarer Foothills
-22. Snowden Drifts
-23. Lornar's Pass
-24. Timberline Falls
-25. Frostgorge Sound
-26. Fireheart Rise
-27. Diessa Plateau
-28. Plains of Ashford
-29. Blazeridge Steppes
-30. Iron Marches
-31. Fields of Ruin
-
+17. Dredgehaunt Cliffs
+18. Wayfarer Foothills
+19. Snowden Drifts
+20. Lornar's Pass
+21. Timberline Falls
+22. Frostgorge Sound
+23. Fireheart Rise
+24. Diessa Plateau
+25. Plains of Ashford
+26. Blazeridge Steppes
+27. Iron Marches
+28. Fields of Ruin
+29. Straits of Devastation
+30. Malchor's Leap
+31. Cursed Shore
 ***
 
 Furthermore, if you fancy a try at speedrunning and would like to download my LiveSplits split setup, you can get that [here.](https://drive.google.com/file/d/1G-1QEOm64uKQJMXHPnWIigdlXvMDxhK6/view?usp=sharing)
